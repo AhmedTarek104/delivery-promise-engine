@@ -1,0 +1,256 @@
+{
+  "orders": 52612,
+  "olist_avg_promise": 23.44,
+  "late_pct": 7.75,
+  "model_avg_promise_same_late_rate": 21.27,
+  "days_saved": 2.17,
+  "days_saved_95ci": [
+    1.38,
+    3.12
+  ],
+  "bootstrap_runs_used": 1000,
+  "closest_target": "model_0.9",
+  "months": [
+    {
+      "month": "2018-01",
+      "olist_late": 5.7,
+      "olist_days": 26.94,
+      "model_late": 7.31,
+      "model_days": 24.4,
+      "orders": 7069
+    },
+    {
+      "month": "2018-02",
+      "olist_late": 14.13,
+      "olist_days": 25.16,
+      "model_late": 16.02,
+      "model_days": 22.92,
+      "orders": 6555
+    },
+    {
+      "month": "2018-03",
+      "olist_late": 18.96,
+      "olist_days": 22.67,
+      "model_late": 16.51,
+      "model_days": 23.07,
+      "orders": 7003
+    },
+    {
+      "month": "2018-04",
+      "olist_late": 4.51,
+      "olist_days": 24.31,
+      "model_late": 2.72,
+      "model_days": 25.16,
+      "orders": 6791
+    },
+    {
+      "month": "2018-05",
+      "olist_late": 6.59,
+      "olist_days": 23.52,
+      "model_late": 7.32,
+      "model_days": 21.37,
+      "orders": 6719
+    },
+    {
+      "month": "2018-06",
+      "olist_late": 1.16,
+      "olist_days": 28.41,
+      "model_late": 4.79,
+      "model_days": 17.07,
+      "orders": 6050
+    },
+    {
+      "month": "2018-07",
+      "olist_late": 3.38,
+      "olist_days": 20.33,
+      "model_late": 4.56,
+      "model_days": 17.85,
+      "orders": 6119
+    },
+    {
+      "month": "2018-08",
+      "olist_late": 6.23,
+      "olist_days": 15.81,
+      "model_late": 7.45,
+      "model_days": 12.35,
+      "orders": 6306
+    }
+  ],
+  "states": [
+    {
+      "state": "SP",
+      "olist_late": 5.01,
+      "olist_days": 18.6,
+      "model_late": 7.72,
+      "model_days": 14.78,
+      "orders": 23277
+    },
+    {
+      "state": "RJ",
+      "olist_late": 13.78,
+      "olist_days": 28.47,
+      "model_late": 11.51,
+      "model_days": 26.44,
+      "orders": 6323
+    },
+    {
+      "state": "MG",
+      "olist_late": 6.21,
+      "olist_days": 24.45,
+      "model_late": 7.46,
+      "model_days": 20.32,
+      "orders": 6057
+    },
+    {
+      "state": "RS",
+      "olist_late": 7.2,
+      "olist_days": 29.07,
+      "model_late": 7.46,
+      "model_days": 27.01,
+      "orders": 2721
+    },
+    {
+      "state": "PR",
+      "olist_late": 4.78,
+      "olist_days": 24.29,
+      "model_late": 6.67,
+      "model_days": 20.66,
+      "orders": 2700
+    },
+    {
+      "state": "SC",
+      "olist_late": 8.91,
+      "olist_days": 26.17,
+      "model_late": 6.99,
+      "model_days": 26.64,
+      "orders": 1874
+    },
+    {
+      "state": "BA",
+      "olist_late": 14.05,
+      "olist_days": 29.04,
+      "model_late": 11.21,
+      "model_days": 29.6,
+      "orders": 1722
+    },
+    {
+      "state": "DF",
+      "olist_late": 6.72,
+      "olist_days": 23.62,
+      "model_late": 6.22,
+      "model_days": 21.95,
+      "orders": 1190
+    },
+    {
+      "state": "ES",
+      "olist_late": 13.83,
+      "olist_days": 25.25,
+      "model_late": 9.41,
+      "model_days": 25.75,
+      "orders": 1041
+    },
+    {
+      "state": "GO",
+      "olist_late": 7.79,
+      "olist_days": 26.2,
+      "model_late": 6.04,
+      "model_days": 25.77,
+      "orders": 1027
+    },
+    {
+      "state": "PE",
+      "olist_late": 9.99,
+      "olist_days": 29.73,
+      "model_late": 7.52,
+      "model_days": 30.52,
+      "orders": 851
+    },
+    {
+      "state": "CE",
+      "olist_late": 19.15,
+      "olist_days": 30.52,
+      "model_late": 14.87,
+      "model_days": 31.17,
+      "orders": 632
+    },
+    {
+      "state": "MT",
+      "olist_late": 5.92,
+      "olist_days": 31.76,
+      "model_late": 6.98,
+      "model_days": 28.52,
+      "orders": 473
+    },
+    {
+      "state": "PA",
+      "olist_late": 16.59,
+      "olist_days": 37.53,
+      "model_late": 16.81,
+      "model_days": 35.72,
+      "orders": 452
+    },
+    {
+      "state": "MS",
+      "olist_late": 14.43,
+      "olist_days": 25.92,
+      "model_late": 13.2,
+      "model_days": 24.44,
+      "orders": 409
+    },
+    {
+      "state": "MA",
+      "olist_late": 20.12,
+      "olist_days": 28.57,
+      "model_late": 10.79,
+      "model_days": 32.52,
+      "orders": 343
+    }
+  ],
+  "stars_by_delay": [
+    {
+      "delay": "15+ early",
+      "stars": 4.32,
+      "orders": 17904
+    },
+    {
+      "delay": "8 to 14 early",
+      "stars": 4.31,
+      "orders": 18482
+    },
+    {
+      "delay": "4 to 7 early",
+      "stars": 4.27,
+      "orders": 7893
+    },
+    {
+      "delay": "1 to 3 early",
+      "stars": 4.2,
+      "orders": 3169
+    },
+    {
+      "delay": "on the day",
+      "stars": 4.12,
+      "orders": 858
+    },
+    {
+      "delay": "1 to 3 late",
+      "stars": 3.31,
+      "orders": 1155
+    },
+    {
+      "delay": "4 to 7 late",
+      "stars": 2.04,
+      "orders": 1114
+    },
+    {
+      "delay": "8 to 14 late",
+      "stars": 1.62,
+      "orders": 908
+    },
+    {
+      "delay": "15+ late",
+      "stars": 1.7,
+      "orders": 815
+    }
+  ]
+}

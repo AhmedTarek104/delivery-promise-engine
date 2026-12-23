@@ -1,0 +1,74 @@
+[
+  {
+    "adjustment": "factor",
+    "orders_placed_days_ago": [
+      63,
+      28
+    ],
+    "development": 24.91,
+    "test": 26.7
+  },
+  {
+    "adjustment": "factor",
+    "orders_placed_days_ago": [
+      35,
+      14
+    ],
+    "development": 25.06,
+    "test": 25.19
+  },
+  {
+    "adjustment": "factor",
+    "orders_placed_days_ago": [
+      120,
+      28
+    ],
+    "development": 24.62,
+    "test": 24.86
+  },
+  {
+    "adjustment": "factor",
+    "orders_placed_days_ago": [
+      180,
+      28
+    ],
+    "development": 24.66,
+    "test": 24.18
+  },
+  {
+    "adjustment": "days added",
+    "orders_placed_days_ago": [
+      63,
+      28
+    ],
+    "development": 24.83,
+    "test": 29.1
+  },
+  {
+    "adjustment": "days added",
+    "orders_placed_days_ago": [
+      35,
+      14
+    ],
+    "development": 24.94,
+    "test": 25.11
+  },
+  {
+    "adjustment": "days added",
+    "orders_placed_days_ago": [
+      120,
+      28
+    ],
+    "development": 24.66,
+    "test": 26.05
+  },
+  {
+    "adjustment": "days added",
+    "orders_placed_days_ago": [
+      180,
+      28
+    ],
+    "development": 24.77,
+    "test": 24.18
+  }
+]

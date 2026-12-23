@@ -1,0 +1,223 @@
+{
+  "period": "development",
+  "from": "2017-09-01",
+  "to": "2017-12-31",
+  "orders": 21429,
+  "median_actual_days": 12.0,
+  "olist": {
+    "avg_promise_days": 24.58,
+    "late_pct": 7.86
+  },
+  "promise_at_olist_late_rate": {
+    "route": 25.49,
+    "scaled": 24.91,
+    "model": 23.79
+  },
+  "curves": {
+    "route": [
+      {
+        "target": 0.8,
+        "avg_promise_days": 14.55,
+        "late_pct": 31.08
+      },
+      {
+        "target": 0.85,
+        "avg_promise_days": 15.86,
+        "late_pct": 26.13
+      },
+      {
+        "target": 0.9,
+        "avg_promise_days": 17.85,
+        "late_pct": 19.78
+      },
+      {
+        "target": 0.92,
+        "avg_promise_days": 18.95,
+        "late_pct": 17.15
+      },
+      {
+        "target": 0.94,
+        "avg_promise_days": 20.41,
+        "late_pct": 14.22
+      },
+      {
+        "target": 0.95,
+        "avg_promise_days": 21.43,
+        "late_pct": 12.46
+      },
+      {
+        "target": 0.96,
+        "avg_promise_days": 22.67,
+        "late_pct": 10.74
+      },
+      {
+        "target": 0.97,
+        "avg_promise_days": 24.41,
+        "late_pct": 8.7
+      },
+      {
+        "target": 0.98,
+        "avg_promise_days": 26.94,
+        "late_pct": 6.73
+      },
+      {
+        "target": 0.99,
+        "avg_promise_days": 31.82,
+        "late_pct": 3.72
+      }
+    ],
+    "scaled": [
+      {
+        "target": 0.8,
+        "avg_promise_days": 16.07,
+        "late_pct": 25.21
+      },
+      {
+        "target": 0.85,
+        "avg_promise_days": 17.51,
+        "late_pct": 20.22
+      },
+      {
+        "target": 0.9,
+        "avg_promise_days": 19.39,
+        "late_pct": 15.43
+      },
+      {
+        "target": 0.92,
+        "avg_promise_days": 20.54,
+        "late_pct": 13.37
+      },
+      {
+        "target": 0.94,
+        "avg_promise_days": 22.21,
+        "late_pct": 11.06
+      },
+      {
+        "target": 0.95,
+        "avg_promise_days": 23.26,
+        "late_pct": 9.73
+      },
+      {
+        "target": 0.96,
+        "avg_promise_days": 24.12,
+        "late_pct": 8.61
+      },
+      {
+        "target": 0.97,
+        "avg_promise_days": 25.82,
+        "late_pct": 7.0
+      },
+      {
+        "target": 0.98,
+        "avg_promise_days": 28.69,
+        "late_pct": 5.19
+      },
+      {
+        "target": 0.99,
+        "avg_promise_days": 33.44,
+        "late_pct": 3.08
+      }
+    ],
+    "model": [
+      {
+        "target": 0.8,
+        "avg_promise_days": 14.8,
+        "late_pct": 29.13
+      },
+      {
+        "target": 0.85,
+        "avg_promise_days": 16.05,
+        "late_pct": 24.01
+      },
+      {
+        "target": 0.9,
+        "avg_promise_days": 17.79,
+        "late_pct": 18.35
+      },
+      {
+        "target": 0.92,
+        "avg_promise_days": 18.84,
+        "late_pct": 15.61
+      },
+      {
+        "target": 0.94,
+        "avg_promise_days": 20.15,
+        "late_pct": 12.94
+      },
+      {
+        "target": 0.95,
+        "avg_promise_days": 21.05,
+        "late_pct": 11.5
+      },
+      {
+        "target": 0.96,
+        "avg_promise_days": 22.07,
+        "late_pct": 10.01
+      },
+      {
+        "target": 0.97,
+        "avg_promise_days": 23.51,
+        "late_pct": 8.12
+      },
+      {
+        "target": 0.98,
+        "avg_promise_days": 25.87,
+        "late_pct": 5.96
+      },
+      {
+        "target": 0.99,
+        "avg_promise_days": 30.02,
+        "late_pct": 3.53
+      }
+    ]
+  },
+  "warning": {
+    "shipments": 21078,
+    "late_pct": 7.42,
+    "days_left_rule": {
+      "auc": 0.57,
+      "top_5pct": {
+        "caught": 0.123,
+        "precision": 0.183
+      },
+      "top_10pct": {
+        "caught": 0.169,
+        "precision": 0.126
+      },
+      "top_20pct": {
+        "caught": 0.275,
+        "precision": 0.102
+      }
+    },
+    "route_speed_rule": {
+      "auc": 0.68,
+      "top_5pct": {
+        "caught": 0.193,
+        "precision": 0.287
+      },
+      "top_10pct": {
+        "caught": 0.281,
+        "precision": 0.208
+      },
+      "top_20pct": {
+        "caught": 0.418,
+        "precision": 0.155
+      }
+    },
+    "model": {
+      "auc": 0.702,
+      "top_5pct": {
+        "caught": 0.205,
+        "precision": 0.305
+      },
+      "top_10pct": {
+        "caught": 0.296,
+        "precision": 0.22
+      },
+      "top_20pct": {
+        "caught": 0.431,
+        "precision": 0.16
+      }
+    }
+  }
+}
